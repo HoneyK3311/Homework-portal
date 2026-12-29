@@ -164,7 +164,7 @@
                 {% for item in solutions %}
                 <div class="solution-card">
                     <div class="question-info">
-                        <span class="q-num">{{ item.no }}번</span>
+                        <span class="q-num">{{ '%02d-%d'|format(item.no // 1000, item.no % 1000) if item.no >= 1000 else item.no }}번</span>
                         <span class="q-id">{{ item.original_id }}</span>
                     </div>
                     
